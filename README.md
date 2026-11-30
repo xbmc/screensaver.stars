@@ -3,9 +3,9 @@
 This is a [Kodi](https://kodi.tv) screensaver addon.
 
 [![License: GPL v2+](https://img.shields.io/badge/License-GPL%20v2+-blue.svg)](LICENSE.md)
-[![Build and run tests](https://github.com/xbmc/screensaver.stars/actions/workflows/build.yml/badge.svg?branch=Nexus)](https://github.com/xbmc/screensaver.stars/actions/workflows/build.yml)
-[![Build Status](https://dev.azure.com/teamkodi/binary-addons/_apis/build/status/xbmc.screensaver.stars?branchName=Nexus)](https://dev.azure.com/teamkodi/binary-addons/_build/latest?definitionId=49&branchName=Nexus)
-[![Build Status](https://jenkins.kodi.tv/view/Addons/job/xbmc/job/screensaver.stars/job/Nexus/badge/icon)](https://jenkins.kodi.tv/blue/organizations/jenkins/xbmc%2Fscreensaver.stars/branches/)
+[![Build and run tests](https://github.com/xbmc/screensaver.stars/actions/workflows/build.yml/badge.svg?branch=Q)](https://github.com/xbmc/screensaver.stars/actions/workflows/build.yml)
+[![Build Status](https://dev.azure.com/teamkodi/binary-addons/_apis/build/status/xbmc.screensaver.stars?branchName=Q)](https://dev.azure.com/teamkodi/binary-addons/_build/latest?definitionId=49&branchName=Q)
+[![Build Status](https://jenkins.kodi.tv/view/Addons/job/xbmc/job/screensaver.stars/job/Q/badge/icon)](https://jenkins.kodi.tv/blue/organizations/jenkins/xbmc%2Fscreensaver.stars/branches/)
 <!--- [![Build Status](https://ci.appveyor.com/api/projects/status/github/xbmc/screensaver.stars?svg=true)](https://ci.appveyor.com/project/xbmc/screensaver-stars) -->
 
 ## Build instructions
